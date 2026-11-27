@@ -1,0 +1,21 @@
+{
+  "name": "coy-discover",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Swipe-based Discover tab for the Coy SDE intern assignment. Matches only when both people have liked each other.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test test/discover.test.js test/api.test.js test/features.test.js"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "dependencies": {
+    "next": "^15.5.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
